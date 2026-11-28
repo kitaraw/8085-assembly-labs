@@ -1,0 +1,5 @@
+# Local assembler outputs are kept only when they are part of a checked result.
+*.obj
+*.r04
+*.tmp
+

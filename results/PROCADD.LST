@@ -1,0 +1,50 @@
+################################################################################
+#                                                                              #
+#    Micro Series 8085 Assembler V1.80/MD2              10/Apr/17  12:38:01    #
+#                                                                              #
+#       Source   =   procadd.asm                                               #
+#       List     =   procadd.lst                                               #
+#       Object   =   procadd.obj                                               #
+#       Options  =   x                                                         #
+#                                                                              #
+#                                               (c) Copyright IAR Systems 1985 #
+################################################################################
+
+
+    1  0100                   ORG 0100h
+    2                 
+    3  0100 3A263A            LDA 3A26h
+    4  0103 47                MOV B,A
+    5  0104 3A273A            LDA 3A27h
+    6  0107 80                ADD B
+    7  0108 32273A            STA 3A27h
+    8  010B                   END
+
+    Errors:  None         ###########
+    Bytes:   11           # procadd #
+    CRC:     E896         ###########
+
+                  Symbol and Cross Reference Table
+                  ================================
+
+  Symbol    Value Type  Defline   Refline
+
+                        Segment Definitions
+                        ===================
+
+
+                        External Symbols
+                        ================
+
+
+                        Public Symbols
+                        ==============
+
+
+                        Local Symbols
+                        =============
+
+
+                        Macro Definitions
+                        =================
+

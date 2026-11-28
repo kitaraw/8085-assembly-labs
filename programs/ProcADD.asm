@@ -1,0 +1,8 @@
+	ORG 0100h
+
+	LDA 3A26h
+	MOV B,A
+	LDA 3A27h
+	ADD B
+	STA 3A27h
+	END
